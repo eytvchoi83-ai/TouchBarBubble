@@ -1,0 +1,5 @@
+.build/
+TouchBarBubble.app/
+*.zip
+*.log
+.DS_Store
