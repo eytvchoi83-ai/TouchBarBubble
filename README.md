@@ -1,5 +1,7 @@
 # 터치바 메모 (TouchBarBubble)
 
+**한국어** · [English](README.en.md)
+
 > **TouchBarBubble** — Sticky notes that float on your MacBook's Touch Bar.
 > The bubble changes color as the deadline approaches.
 
